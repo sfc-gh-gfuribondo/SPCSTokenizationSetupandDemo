@@ -1,0 +1,15 @@
+target/
+.git/
+.gitignore
+*.md
+.idea/
+.vscode/
+*.iml
+.DS_Store
+tests/
+app/
+snowflake/
+scripts/
+vault-init/
+docker-compose.yml
+
